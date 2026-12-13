@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TYSHA — преміальний лісовий ретрит-простір та еко-готель біля гірського озера в Карпатах. Відокремлені A-Frame вілли, панорамні куполи, гарячі купелі фурако та ресторан сучасної локаворської кухні.">
+  <meta name="keywords" content="глемпінг Карпати, еко-готель, оренда будиночка в лісі, A-frame, чан фурако, відпочинок біля озера, ретрит">
+  <meta name="theme-color" content="#1D2B24">
+  <meta property="og:title" content="TYSHA — Преміальний лісовий глемпінг та еко-готель біля озера">
+  <meta property="og:description" content="Мистецтво сповільнюватися серед вікових сосен. Приватні вілли з панорамними вікнами та гарячими купелями на березі гірського озера.">
+  <meta property="og:type" content="website">
+  
+  <title>TYSHA — Преміальний лісовий глемпінг та еко-готель біля озера</title>
+  
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231D2B24' d='M16 2 L23 13 L19 13 L26 23 L6 23 L13 13 L9 13 Z'/%3E%3Crect x='14' y='23' width='4' height='7' fill='%23B86B4B'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts з підтримкою кирилиці: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Головні стилі -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       1. ФІКСОВАНИЙ HEADER
+       ========================================== -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <a href="#hero" class="logo" aria-label="TYSHA — на головну">
+        <span class="logo-text">TYSHA</span>
+        <span class="logo-sub">forest retreat</span>
+      </a>
+
+      <!-- Десктопна навігація -->
+      <nav class="nav" aria-label="Основна навігація">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#villas" class="nav-link">Будиночки</a></li>
+          <li class="nav-item"><a href="#philosophy" class="nav-link">Атмосфера</a></li>
+          <li class="nav-item"><a href="#map" class="nav-link">Територія</a></li>
+          <li class="nav-item"><a href="#seasons" class="nav-link">Враження</a></li>
+          <li class="nav-item"><a href="#faq" class="nav-link">Як дістатися</a></li>
+        </ul>
+      </nav>
+
+      <!-- Дії у шапці -->
+      <div class="header-actions">
+        <a href="#calculator" class="btn btn-primary header-btn">
+          <span>Забронювати</span>
+        </a>
+        
+        <!-- Кнопка мобільного меню -->
+        <button class="burger-btn" id="burgerBtn" aria-label="Відкрити меню" aria-expanded="false">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Мобільне меню (Overlay) -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <div class="mobile-menu-header">
+        <span class="mobile-logo">TYSHA</span>
+        <button class="mobile-close-btn" id="mobileCloseBtn" aria-label="Закрити меню">&times;</button>
+      </div>
+      <nav class="mobile-nav">
+        <ul class="mobile-nav-list">
+          <li><a href="#villas" class="mobile-nav-link"><span>01</span> Будиночки</a></li>
+          <li><a href="#philosophy" class="mobile-nav-link"><span>02</span> Атмосфера</a></li>
+          <li><a href="#map" class="mobile-nav-link"><span>03</span> Путівник територією</a></li>
+          <li><a href="#seasons" class="mobile-nav-link"><span>04</span> Сезони та враження</a></li>
+          <li><a href="#calculator" class="mobile-nav-link"><span>05</span> Розрахунок броні</a></li>
+          <li><a href="#faq" class="mobile-nav-link"><span>06</span> Часті запитання</a></li>
+          <li><a href="#footer" class="mobile-nav-link"><span>07</span> Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu-footer">
+        <p class="mobile-phone">+380 (67) 840 22 11</p>
+        <p class="mobile-location">Карпатський біосферний заповідник, оз. Марічейка</p>
+        <a href="#calculator" class="btn btn-primary btn-block mobile-book-btn">Забронювати віллу</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================
+         2. HERO СЕКЦІЯ (100vh)
+         ========================================== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=2000&q=85');"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="pulse-dot"></span>
+          <span>Заповідні Карпати • Сезон спокою 2026</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          <span class="font-serif">TYSHA</span> — мистецтво <em>сповільнюватися</em> серед вікових сосен
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          Відокремлені A-Frame шале та скляні куполи на березі гірського озера. 
+          Простір тиші, дров’яних купелей фурако та цілковитого відновлення зв’язку з природою.
+        </p>
+
+        <!-- Швидка панель бронювання (Quick Booking Bar) -->
+        <div class="quick-booking-bar reveal">
+          <div class="quick-field">
+            <span class="quick-label">Будинок</span>
+            <select id="quickVillaSelect" class="quick-select" aria-label="Оберіть формат розміщення">
+              <option value="a-frame" selected>A-Frame біля води (від 6 500 ₴)</option>
+              <option value="forest-dome">Панорамний купол у лісі (від 7 200 ₴)</option>
+              <option value="mirror-cabin">Дзеркальний будинок із фурако (від 8 900 ₴)</option>
+              <option value="family-villa">Сімейна вілла з каміном (від 11 500 ₴)</option>
+            </select>
+          </div>
+
+          <div class="quick-divider"></div>
+
+          <div class="quick-field">
+            <span class="quick-label">Заїзд</span>
+            <input type="date" id="quickCheckIn" class="quick-input" aria-label="Дата заїзду">
+          </div>
+
+          <div class="quick-divider"></div>
+
+          <div class="quick-field">
+            <span class="quick-label">Виїзд</span>
+            <input type="date" id="quickCheckOut" class="quick-input" aria-label="Дата виїзду">
+          </div>
+
+          <div class="quick-divider"></div>
+
+          <div class="quick-field">
+            <span class="quick-label">Гості</span>
+            <select id="quickGuestsSelect" class="quick-select" aria-label="Кількість гостей">
+              <option value="2">2 гостей</option>
+              <option value="3">3 гостей</option>
+              <option value="4">4 гостей</option>
+              <option value="6">до 6 гостей</option>
+            </select>
+          </div>
+
+          <button type="button" id="quickSubmitBtn" class="btn btn-terracotta quick-btn">
+            <span>Обрати дати</span>
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Індикатор скролу -->
+      <a href="#philosophy" class="scroll-indicator" aria-label="Гортати вниз до філософії">
+        <span class="scroll-text">Гортайте вниз</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ==========================================
+         3. ФІЛОСОФІЯ МІСЦЯ (EDITORIAL-БЛОК)
+         ========================================== -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container">
+        <div class="editorial-top">
+          <div class="section-tag">
+            <span class="tag-number">01</span>
+            <span class="tag-title">Філософія простору</span>
+          </div>
+          <h2 class="editorial-headline">
+            Справжня розкіш сьогодення — це не позолота, а <em>абсолютна тиша</em>, запах мокрої хвої та дзеркальне плесо гірського озера
+          </h2>
+        </div>
+
+        <!-- Асиметрична сітка Kinfolk -->
+        <div class="editorial-grid">
+          <div class="editorial-col-quote">
+            <blockquote class="editorial-quote">
+              «Ми створили TYSHA як протиотруту від сенсорного перенасичення мегаполісів. 
+              Тут немає телевізорів, нав’язливих аніматорів і міського шуму. 
+              Тільки аромат вікових смерек, ранковий туман над прохолодною водою 
+              та живий вогонь каміна, що нагадує про головне».
+            </blockquote>
+            <div class="quote-author">
+              <span class="author-name">Олексій та Софія Руденки</span>
+              <span class="author-role">Засновники та архітектори ретрит-простору TYSHA</span>
+            </div>
+
+            <!-- 3 ключові цифри -->
+            <div class="stats-row">
+              <div class="stat-card">
+                <span class="stat-number">12</span>
+                <span class="stat-label">відокремлених вілл у лісі</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">40</span>
+                <span class="stat-label">гектарів заповідного масиву</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number">0</span>
+                <span class="stat-label">метрів до берега озера</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="editorial-col-media">
+            <div class="media-card media-large">
+              <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=85" 
+                   alt="Панорамна спальня з видом на хвойний ліс" 
+                   loading="lazy">
+              <div class="media-caption">
+                <span>Панорамний вид з вілли «Дзеркальний дім»</span>
+              </div>
+            </div>
+            <div class="media-card media-small">
+              <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=85" 
+                   alt="Гарячий чан фурако на дровах серед дерев" 
+                   loading="lazy">
+              <div class="media-caption">
+                <span>Гаряча купіль фурако з ялицевими гілками</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         4. КАТАЛОГ ВІЛЛ І БУДИНОЧКІВ
+         ========================================== -->
+    <section class="section villas-section" id="villas">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-left">
+            <div class="section-tag">
+              <span class="tag-number">02</span>
+              <span class="tag-title">Простір для усамітнення</span>
+            </div>
+            <h2 class="section-title">Каталог вілл та будиночків</h2>
+            <p class="section-desc">
+              Кожна вілла інтегрована в природний рельєф без шкоди для дерев. Відстань між будинками становить щонайменше 70 метрів.
+            </p>
+          </div>
+
+          <!-- Фільтри -->
+          <div class="filters-wrap">
+            <span class="filters-title">Фільтрувати:</span>
+            <div class="filter-buttons" role="group" aria-label="Фільтри вілл">
+              <button type="button" class="filter-btn active" data-filter="all">Всі варіанти (4)</button>
+              <button type="button" class="filter-btn" data-filter="couple">Для двох (2)</button>
+              <button type="button" class="filter-btn" data-filter="tub">З власною купеллю (2)</button>
+              <button type="button" class="filter-btn" data-filter="family">Для сім’ї / компанії (1)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Контейнер для карток (рендериться через data.js та main.js) -->
+        <div class="villas-grid" id="villasContainer">
+          <!-- Динамічний рендер картки з галереєю, зручностями та ціною -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         5. ПУТІВНИК ТЕРИТОРІЄЮ (ІНТЕРАКТИВНА МАПА)
+         ========================================== -->
+    <section class="section map-section" id="map">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-left">
+            <div class="section-tag">
+              <span class="tag-number">03</span>
+              <span class="tag-title">40 гектарів первозданного простору</span>
+            </div>
+            <h2 class="section-title">Путівник територією TYSHA</h2>
+            <p class="section-desc">
+              Натискайте на інтерактивні маркери схеми, щоб дізнатися подробиці про кожну локацію нашого ретрит-простору.
+            </p>
+          </div>
+        </div>
+
+        <div class="map-interactive-layout">
+          <!-- Інтерактивне полотно мапи (SVG + піни) -->
+          <div class="map-wrapper" id="mapWrapper">
+            <!-- Топографічна стилізована SVG-мапа -->
+            <svg class="map-svg-bg" viewBox="0 0 1000 650" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="lakeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#4B6658" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#2D4337" stop-opacity="0.85"/>
+                </linearGradient>
+                <pattern id="forestPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                  <path d="M20 5 L26 18 L22 18 L28 30 L12 30 L18 18 L14 18 Z" fill="#24342B" opacity="0.12"/>
+                </pattern>
+              </defs>
+
+              <!-- Фон лісу -->
+              <rect width="1000" height="650" fill="#EAE4D7"/>
+              <rect width="1000" height="650" fill="url(#forestPattern)"/>
+
+              <!-- Топографічні контурні лінії -->
+              <path d="M-50 150 Q250 80 500 130 T1050 90" fill="none" stroke="#D8D0C2" stroke-width="1.5" stroke-dasharray="6,4"/>
+              <path d="M-50 280 Q200 240 550 290 T1050 240" fill="none" stroke="#D8D0C2" stroke-width="1.5" stroke-dasharray="6,4"/>
+              <path d="M-50 420 Q300 390 600 440 T1050 400" fill="none" stroke="#D8D0C2" stroke-width="1.5" stroke-dasharray="6,4"/>
+              <path d="M-50 560 Q280 530 650 580 T1050 550" fill="none" stroke="#D8D0C2" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+              <!-- Озеро (контур гірського плеса) -->
+              <path d="M520 80 C680 70 820 120 920 220 C1000 300 980 430 880 490 C780 550 630 520 550 430 C490 360 480 280 500 200 C510 140 480 90 520 80 Z" 
+                    fill="url(#lakeGrad)" stroke="#3E574A" stroke-width="2"/>
+
+              <!-- Хвилі озера -->
+              <path d="M620 200 Q660 190 700 200" fill="none" stroke="#A6BFB0" stroke-width="1.5" opacity="0.6"/>
+              <path d="M720 260 Q760 250 800 260" fill="none" stroke="#A6BFB0" stroke-width="1.5" opacity="0.6"/>
+              <path d="M600 320 Q640 310 680 320" fill="none" stroke="#A6BFB0" stroke-width="1.5" opacity="0.6"/>
+
+              <!-- Стежки на території -->
+              <path d="M280 250 Q360 300 480 156" fill="none" stroke="#B86B4B" stroke-width="2" stroke-dasharray="4,6" opacity="0.75"/>
+              <path d="M280 250 Q380 350 440 416" fill="none" stroke="#B86B4B" stroke-width="2" stroke-dasharray="4,6" opacity="0.75"/>
+              <path d="M440 416 Q540 380 620 312" fill="none" stroke="#B86B4B" stroke-width="2" stroke-dasharray="4,6" opacity="0.75"/>
+              <path d="M620 312 Q680 260 740 182" fill="none" stroke="#B86B4B" stroke-width="2" stroke-dasharray="4,6" opacity="0.75"/>
+              <path d="M280 250 Q220 360 180 468" fill="none" stroke="#B86B4B" stroke-width="2" stroke-dasharray="4,6" opacity="0.75"/>
+
+              <!-- Написи на карті -->
+              <text x="730" y="380" fill="#EAE4D7" font-family="'Cormorant Garamond', serif" font-size="28" font-style="italic" opacity="0.6">Гірське озеро</text>
+              <text x="80" y="80" fill="#5C665E" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" letter-spacing="2" opacity="0.7">ЗАПОВІДНИЙ СХИЛ (ПІВНІЧ)</text>
+            </svg>
+
+            <!-- Контейнер інтерактивних пінів (координати в % генеруються з data.js) -->
+            <div class="map-pins-overlay" id="mapPinsContainer">
+              <!-- Піни генеруються через JS -->
+            </div>
+
+            <!-- Легенда мапи -->
+            <div class="map-legend">
+              <span class="legend-item"><span class="legend-pin"></span> Локація</span>
+              <span class="legend-item"><span class="legend-trail"></span> Еко-стежка</span>
+              <span class="legend-item"><span class="legend-lake"></span> Гірське озеро</span>
+            </div>
+          </div>
+
+          <!-- Картка інформації про обрану точку -->
+          <div class="map-details-card" id="mapDetailsCard">
+            <!-- Динамічно оновлюється кліком на пін -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         6. СЕЗОНИ ТА ВРАЖЕННЯ (ВКЛАДКИ ЛІТО / ЗИМА)
+         ========================================== -->
+    <section class="section seasons-section" id="seasons">
+      <div class="container">
+        <div class="seasons-head">
+          <div class="section-tag">
+            <span class="tag-number">04</span>
+            <span class="tag-title">Карпатські цикли</span>
+          </div>
+          <h2 class="section-title">Сезони та враження</h2>
+          <p class="section-desc">
+            TYSHA живе у гармонії з природним календарем. Оберіть пору року, щоб поглянути, як трансформується відпочинок.
+          </p>
+
+          <!-- Перемикач сезонів -->
+          <div class="season-switcher" role="tablist" aria-label="Перемикач сезону">
+            <button type="button" class="season-tab-btn active" role="tab" aria-selected="true" data-season="summer">
+              <span class="season-icon">☀</span>
+              <span>Літній сезон (Травень — Жовтень)</span>
+            </button>
+            <button type="button" class="season-tab-btn" role="tab" aria-selected="false" data-season="winter">
+              <span class="season-icon">❄</span>
+              <span>Зимовий сезон (Листопад — Квітень)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Опис поточного сезону -->
+        <div class="season-banner" id="seasonBanner">
+          <span class="season-tagline" id="seasonTagline">Час теплого сонця, прохолоди гірського озера та довгих вечорів</span>
+        </div>
+
+        <!-- Сітка карток вражень -->
+        <div class="experiences-grid" id="experiencesContainer">
+          <!-- Рендериться через JS відповідно до обраного сезону -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         7. ІНТЕРАКТИВНИЙ КАЛЬКУЛЯТОР БРОНЮВАННЯ
+         ========================================== -->
+    <section class="section calc-section" id="calculator">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag justify-center">
+            <span class="tag-number">05</span>
+            <span class="tag-title">Сплануйте свій ретрит</span>
+          </div>
+          <h2 class="section-title">Калькулятор бронювання</h2>
+          <p class="section-desc max-w-600">
+            Миттєвий розрахунок вартості відпочинку, вибір додаткових ритуалів та автоматична <strong>знижка 15%</strong> при бронюванні від 3 ночей.
+          </p>
+        </div>
+
+        <div class="calc-grid">
+          <!-- Ліва колонка: Інтерактивна форма -->
+          <div class="calc-form-card">
+            <form id="bookingCalcForm" class="calc-form" novalidate>
+              
+              <!-- 1. Вибір вілли -->
+              <div class="form-group">
+                <label for="calcVillaSelect" class="form-label">
+                  <span>1. Оберіть формат проживання</span>
+                  <span class="field-hint" id="calcVillaPriceHint">від 6 500 ₴ / ніч</span>
+                </label>
+                <div class="select-wrapper">
+                  <select id="calcVillaSelect" class="form-control" required>
+                    <!-- Генерується через data.js -->
+                  </select>
+                </div>
+              </div>
+
+              <!-- 2. Вибір дат -->
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="calcCheckIn" class="form-label">2. Дата заїзду</label>
+                  <input type="date" id="calcCheckIn" class="form-control" required>
+                  <span class="field-sub">Заїзд після 15:00</span>
+                </div>
+                <div class="form-group">
+                  <label for="calcCheckOut" class="form-label">Дата виїзду</label>
+                  <input type="date" id="calcCheckOut" class="form-control" required>
+                  <span class="field-sub">Виїзд до 11:00</span>
+                </div>
+              </div>
+
+              <!-- 3. Лічильник гостей -->
+              <div class="form-group">
+                <label class="form-label">
+                  <span>3. Кількість гостей</span>
+                  <span class="field-hint" id="capacityLimitHint">Макс. 2 гостей для обраної вілли</span>
+                </label>
+                <div class="guests-counters">
+                  <div class="counter-box">
+                    <div class="counter-info">
+                      <span class="counter-title">Дорослі</span>
+                      <span class="counter-desc">від 12 років</span>
+                    </div>
+                    <div class="counter-controls">
+                      <button type="button" class="counter-btn" id="decAdults" aria-label="Зменшити">−</button>
+                      <span class="counter-val" id="valAdults">2</span>
+                      <button type="button" class="counter-btn" id="incAdults" aria-label="Збільшити">+</button>
+                    </div>
+                  </div>
+
+                  <div class="counter-box">
+                    <div class="counter-info">
+                      <span class="counter-title">Діти</span>
+                      <span class="counter-desc">до 12 років</span>
+                    </div>
+                    <div class="counter-controls">
+                      <button type="button" class="counter-btn" id="decChildren" aria-label="Зменшити">−</button>
+                      <span class="counter-val" id="valChildren">0</span>
+                      <button type="button" class="counter-btn" id="incChildren" aria-label="Збільшити">+</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. Додаткові послуги -->
+              <div class="form-group">
+                <label class="form-label">4. Додаткові ритуали та сервіси</label>
+                <div class="addons-list" id="calcAddonsList">
+                  <!-- Чекбокси сервісів генеруються через JS -->
+                </div>
+              </div>
+
+            </form>
+          </div>
+
+          <!-- Права колонка: Живий журнальний чек -->
+          <div class="calc-receipt-card" id="calcReceiptCard">
+            <div class="receipt-header">
+              <span class="receipt-brand">TYSHA • Резюме розрахунку</span>
+              <div class="receipt-villa-name" id="receiptVillaName">A-Frame біля води</div>
+              <div class="receipt-dates-range" id="receiptDatesRange">Будь ласка, оберіть дати</div>
+            </div>
+
+            <div class="receipt-body">
+              <div class="receipt-line">
+                <span class="receipt-line-title" id="receiptNightsTitle">Проживання (0 ночей)</span>
+                <span class="receipt-line-val" id="receiptBasePrice">0 ₴</span>
+              </div>
+
+              <div class="receipt-addons-details" id="receiptAddonsDetails">
+                <!-- Обрані послуги виводяться тут -->
+              </div>
+
+              <!-- Рядок знижки 15% -->
+              <div class="receipt-discount-line" id="receiptDiscountLine" style="display: none;">
+                <span class="receipt-discount-badge">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                    <line x1="7" y1="7" x2="7.01" y2="7"/>
+                  </svg>
+                  Знижка -15% за ретрит від 3 ночей
+                </span>
+                <span class="receipt-discount-val" id="receiptDiscountVal">-0 ₴</span>
+              </div>
+
+              <div class="receipt-divider"></div>
+
+              <div class="receipt-total-row">
+                <div class="receipt-total-label">
+                  <span>Разом до сплати:</span>
+                  <small>включаючи податки, Starlink та паркінг</small>
+                </div>
+                <div class="receipt-total-sum" id="receiptTotalSum">0 ₴</div>
+              </div>
+            </div>
+
+            <div class="receipt-footer">
+              <button type="button" id="openBookingModalBtn" class="btn btn-terracotta btn-block">
+                <span>Залишити заявку на бронь</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </button>
+              <div class="receipt-guarantee">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+                <span>Безкоштовне скасування за 7 діб до заїзду</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         8. ВІДГУКИ ГОСТЕЙ ТА FAQ
+         ========================================== -->
+    <section class="section reviews-faq-section" id="faq">
+      <div class="container">
+        
+        <!-- Верхня частина: Слайдер відгуків -->
+        <div class="reviews-block">
+          <div class="reviews-header">
+            <div>
+              <div class="section-tag">
+                <span class="tag-number">06</span>
+                <span class="tag-title">Досвід гостей</span>
+              </div>
+              <h2 class="section-title">Слова тих, хто знайшов тут тишу</h2>
+            </div>
+            
+            <!-- Контролери слайдера -->
+            <div class="slider-controls">
+              <button type="button" class="slider-arrow" id="prevReviewBtn" aria-label="Попередній відгук">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+              </button>
+              <button type="button" class="slider-arrow" id="nextReviewBtn" aria-label="Наступний відгук">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="reviews-slider-track" id="reviewsTrack">
+            <!-- Картки відгуків рендеряться з data.js -->
+          </div>
+
+          <!-- Індикатори слайдера (dots) -->
+          <div class="slider-dots" id="reviewsDots"></div>
+        </div>
+
+        <div class="section-spacer"></div>
+
+        <!-- Нижня частина: FAQ акордеон -->
+        <div class="faq-block">
+          <div class="faq-header">
+            <div class="section-tag">
+              <span class="tag-number">07</span>
+              <span class="tag-title">Все, що важливо знати</span>
+            </div>
+            <h2 class="section-title">Часті запитання перед подорожжю</h2>
+            <p class="section-desc">
+              Ми подбали про те, щоб ваш шлях до лісу та перебування в TYSHA були максимально передбачуваними й безтурботними.
+            </p>
+          </div>
+
+          <div class="accordion" id="faqAccordion">
+            <!-- Пункти акордеону рендеряться через data.js та main.js -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       9. ПРЕМІАЛЬНИЙ КОНТРАСТНИЙ FOOTER (#1D2B24)
+       ========================================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#hero" class="footer-logo">
+            <span class="logo-text">TYSHA</span>
+            <span class="logo-sub">forest retreat</span>
+          </a>
+          <p class="footer-motto">
+            Преміальний лісовий ретрит-простір біля гірського озера. 
+            Місце, де шепіт вікових сосен замінює шум мегаполісу.
+          </p>
+
+          <div class="footer-gps">
+            <span class="gps-label">GPS-координати локації:</span>
+            <button type="button" class="gps-copy-btn" id="copyGpsBtn" title="Скопіювати координати">
+              <span>48°21'44.2"N 24°32'18.7"E</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <span class="footer-col-title">Навігація</span>
+          <ul class="footer-links">
+            <li><a href="#villas">Каталог будиночків</a></li>
+            <li><a href="#philosophy">Філософія тиші</a></li>
+            <li><a href="#map">Путівник територією</a></li>
+            <li><a href="#seasons">Сезони та враження</a></li>
+            <li><a href="#calculator">Калькулятор бронювання</a></li>
+            <li><a href="#faq">Часті запитання (FAQ)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contacts-col">
+          <span class="footer-col-title">Зв’язок та консьєрж</span>
+          <p class="footer-contact-item">
+            <strong>Телефон:</strong><br>
+            <a href="tel:+380678402211">+380 (67) 840 22 11</a>
+          </p>
+          <p class="footer-contact-item">
+            <strong>Електронна пошта:</strong><br>
+            <a href="mailto:retreat@tysha-hotel.ua">retreat@tysha-hotel.ua</a>
+          </p>
+          <p class="footer-contact-item">
+            <strong>Локація:</strong><br>
+            Карпатський біосферний масив, урочище Озерне, Івано-Франківська обл.
+          </p>
+
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://telegram.org" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Telegram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-newsletter-col">
+          <span class="footer-col-title">Закритий клуб TYSHA</span>
+          <p class="newsletter-desc">
+            Отримуйте першими сповіщення про відкриття броні на свята та приватні винні дегустації.
+          </p>
+          <form id="newsletterForm" class="newsletter-form">
+            <div class="newsletter-input-group">
+              <input type="email" id="newsletterEmail" class="newsletter-input" placeholder="Ваша ел. пошта" required>
+              <button type="submit" class="newsletter-btn" aria-label="Підписатися">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+            <span class="newsletter-privacy">Жодного спаму. Лише важливі дати та спокій.</span>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          © 2026 TYSHA Retreat & Eco-Hotel. Усі права захищено. Створено з повагою до природи.
+        </div>
+        <div class="footer-legal">
+          <a href="#">Політика конфіденційності</a>
+          <span class="dot-sep">•</span>
+          <a href="#">Публічна оферта</a>
+          <span class="dot-sep">•</span>
+          <a href="#">Правила перебування</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       10. МОДАЛЬНЕ ВІКНО БРОНЮВАННЯ
+       ========================================== -->
+  <div class="modal" id="bookingModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-content">
+        
+        <!-- Кнопка закриття -->
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Закрити вікно">&times;</button>
+
+        <!-- Екран 1: Форма оформлення заявки -->
+        <div class="modal-step" id="modalStepForm">
+          <div class="modal-header">
+            <span class="modal-tag">Крок підтвердження</span>
+            <h3 class="modal-title" id="modalTitle">Оформлення заявки на відпочинок</h3>
+            <p class="modal-desc">
+              Перевірте параметри замовлення та залиште контактні дані. Служба турботи зв’яжеться з вами протягом 15 хвилин.
+            </p>
+          </div>
+
+          <!-- Зводка замовлення -->
+          <div class="modal-order-summary">
+            <div class="summary-line">
+              <span class="summary-label">Обраний будинок:</span>
+              <strong id="modalSummaryVilla">A-Frame біля води</strong>
+            </div>
+            <div class="summary-line">
+              <span class="summary-label">Дати перебування:</span>
+              <span id="modalSummaryDates">—</span>
+            </div>
+            <div class="summary-line">
+              <span class="summary-label">Гості:</span>
+              <span id="modalSummaryGuests">2 дорослих</span>
+            </div>
+            <div class="summary-line">
+              <span class="summary-label">Додаткові ритуали:</span>
+              <span id="modalSummaryAddons">Не обрано</span>
+            </div>
+            <div class="summary-line summary-total">
+              <span class="summary-label">Загальна сума:</span>
+              <span class="summary-price" id="modalSummaryTotal">0 ₴</span>
+            </div>
+          </div>
+
+          <!-- Форма контактів -->
+          <form id="modalBookingForm" class="modal-form">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="clientName" class="form-label">Ваше ім’я та прізвище *</label>
+                <input type="text" id="clientName" class="form-control" placeholder="Олександр Коваль" required>
+              </div>
+              <div class="form-group">
+                <label for="clientPhone" class="form-label">Номер телефону *</label>
+                <input type="tel" id="clientPhone" class="form-control" placeholder="+380 (__) ___-__-__" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="clientEmail" class="form-label">Електронна пошта *</label>
+              <input type="email" id="clientEmail" class="form-control" placeholder="oleksandr@domain.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="clientNote" class="form-label">Особливі побажання (необов’язково)</label>
+              <textarea id="clientNote" class="form-control" rows="2" placeholder="Наприклад: будемо з невеликим песиком, потрібне дитяче крісло або час зустрічі на станції"></textarea>
+            </div>
+
+            <div class="form-checkbox-wrap">
+              <input type="checkbox" id="agreeTerms" class="form-checkbox" required checked>
+              <label for="agreeTerms" class="checkbox-label">
+                Я погоджуюся з правилами заповідного перебування та умовами збереження тиші в ретрит-просторі TYSHA.
+              </label>
+            </div>
+
+            <button type="submit" id="submitBookingBtn" class="btn btn-terracotta btn-block btn-lg">
+              <span>Підтвердити та надіслати заявку</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Екран 2: Успішне підтвердження -->
+        <div class="modal-step modal-success" id="modalStepSuccess" style="display: none;">
+          <div class="success-icon-wrap">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <h3 class="modal-title">Вашу заявку успішно прийнято!</h3>
+          <p class="modal-desc">
+            Дякуємо, що обираєте тишу. Ми зарезервували ваші дати. Персональний консьєрж надіслав деталі на вашу пошту та невдовзі зателефонує для узгодження прибуття.
+          </p>
+          <div class="success-details-card">
+            <p><strong>Номер бронювання:</strong> #TYSHA-<span id="bookingCode">8492</span></p>
+            <p><strong>Очікуємо на вас:</strong> <span id="successDates">—</span></p>
+          </div>
+          <button type="button" class="btn btn-primary btn-block" id="successCloseBtn">
+            Повернутися до перегляду
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       11. TOAST-СПОВІЩЕННЯ
+       ========================================== -->
+  <div class="toast" id="toastNotification" role="alert" aria-live="polite">
+    <div class="toast-content">
+      <span class="toast-icon" id="toastIcon">🌿</span>
+      <span class="toast-message" id="toastMessage">Будиночок успішно обрано</span>
+    </div>
+  </div>
+
+  <!-- Підключення скриптів -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
